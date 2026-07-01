@@ -1,0 +1,7 @@
+echo "# my-second-github-ph" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Developer-Ashraf/my-second-github-ph.git
+git push -u origin main
